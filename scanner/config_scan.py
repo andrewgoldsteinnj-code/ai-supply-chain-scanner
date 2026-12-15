@@ -31,6 +31,8 @@ def scan_mcp(path, text):
         cfg = json.loads(text)
     except ValueError:
         return []
+    if not isinstance(cfg, dict):
+        return []
     servers = cfg.get("mcpServers") or cfg.get("servers") or {}
     if not isinstance(servers, dict):
         return []
