@@ -38,4 +38,4 @@ Pickle files and torch checkpoints are read opcode by opcode with the standard l
 - **Demo data is fictional.** The demo pickle would run an echo of a sample string if someone loaded it. It is built in a temp folder and never committed.
 - **Not tested against a real corpus.** It was tested on the demo project and unit cases only.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.
