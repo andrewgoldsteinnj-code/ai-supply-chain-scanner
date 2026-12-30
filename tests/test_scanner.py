@@ -155,5 +155,5 @@ def test_no_em_dashes():
 
 def test_readme_has_credit_and_limits():
     t = (ROOT / "README.md").read_text()
-    assert "Built with Claude Code, reviewed by Andrew Goldstein" in t and "Known limits" in t
+    assert "Built with Claude Code." in t and "reviewed by Andrew" not in t and "Known limits" in t
     assert re.search(r"never (loads|runs)", t)
